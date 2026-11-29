@@ -683,15 +683,6 @@ body {
     padding: 22px;
   }
 
-  .qr-story {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .qr-code-link {
-    width: 160px;
-    justify-self: center;
-  }
   .gallery-cont{
     display: flex;
     flex-direction: column;
