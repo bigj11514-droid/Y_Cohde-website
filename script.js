@@ -54,6 +54,7 @@ siteNav?.querySelectorAll('a').forEach((link) => {
   link.addEventListener('click', () => setMenu(false));
 });
 
+
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') setMenu(false);
 });
