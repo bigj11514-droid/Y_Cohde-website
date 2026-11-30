@@ -292,16 +292,6 @@ openPayment?.addEventListener('click', () => {
   paymentModal.setAttribute('aria-hidden', 'false');
 });
 
-document.querySelectorAll('.buy-teacher-bot').forEach((button) => {
-  button.addEventListener('click', (event) => {
-    event.preventDefault();
-    const card = button.closest('.project-card');
-    if (!card) return;
-    openProjectModal(card);
-    openPayment?.click();
-  });
-});
-
 paymentMethods.forEach((method) => {
   method.addEventListener('click', () => {
     selectedPaymentMethod = method.dataset.paymentMethod;
