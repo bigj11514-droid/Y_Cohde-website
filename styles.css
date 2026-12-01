@@ -416,28 +416,44 @@ body {
 
 .qr-contact-card {
   display: grid;
-  grid-template-columns: 154px 1fr;
+  grid-template-columns: 190px 1fr;
   align-items: center;
-  gap: 20px;
+  gap: 24px;
   margin-top: 24px;
-  padding: 16px;
-  border: 1px solid rgba(var(--accent-rgb), 0.32);
-  border-radius: 16px;
-  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.11), rgba(255, 255, 255, 0.035));
+  padding: 20px;
+  border: 1px solid rgba(var(--accent-rgb), 0.52);
+  border-radius: 18px;
+  background: linear-gradient(120deg, rgba(var(--accent-rgb), 0.17), rgba(255, 255, 255, 0.035) 68%);
+  box-shadow: 0 0 28px rgba(var(--accent-rgb), 0.12), inset 0 1px rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.qr-contact-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 34px rgba(var(--accent-rgb), 0.2), inset 0 1px rgba(255, 255, 255, 0.1);
 }
 
 .qr-contact-card > a {
   display: block;
-  padding: 8px;
-  border-radius: 10px;
+  padding: 10px;
+  border: 3px solid var(--accent);
+  border-radius: 14px;
   background: #fff;
   line-height: 0;
+  box-shadow: 0 0 0 5px rgba(var(--accent-rgb), 0.13), 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.qr-contact-card > a:hover,
+.qr-contact-card > a:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 7px rgba(var(--accent-rgb), 0.2), 0 14px 28px rgba(0, 0, 0, 0.3);
 }
 
 .qr-contact-card img {
   display: block;
-  width: 138px;
-  height: 138px;
+  width: 164px;
+  height: 164px;
   object-fit: contain;
 }
 
@@ -668,13 +684,20 @@ body {
 
 @media (max-width: 600px) {
   .qr-contact-card {
-    grid-template-columns: 112px 1fr;
-    gap: 14px;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 20px;
+    padding: 22px 18px;
+    text-align: center;
   }
 
   .qr-contact-card img {
-    width: 96px;
-    height: 96px;
+    width: min(58vw, 190px);
+    height: min(58vw, 190px);
+  }
+
+  .qr-contact-copy {
+    max-width: 360px;
   }
 
   .site-header {
