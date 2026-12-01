@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Y_Cohde</title>
+  <defs>
+    <linearGradient id="brand-gradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27b4ff"/>
+      <stop offset="1" stop-color="#72e4ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#07152a" stroke="url(#brand-gradient)" stroke-width="2"/>
+  <path d="M15 17h10l7 10 7-10h10L37 35v13H27V35L15 17Z" fill="url(#brand-gradient)"/>
+  <path d="M43 40h8v8h-8z" fill="#f8fbff"/>
+</svg>
