@@ -1148,11 +1148,17 @@ body::after {
 .agency-project dt { color: var(--accent); font-size: .64rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
 .agency-project dd { margin: 5px 0 0; color: #dce8d2; font-size: .84rem; line-height: 1.5; }
 .agency-project dd ul { display: grid; gap: 4px; margin: 0; padding-left: 16px; }
+.project-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.project-video-card { overflow: hidden; border: 1px solid rgba(var(--accent-rgb), .22); border-radius: 14px; background: rgba(18,23,33,.72); }
+.project-video-poster { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #070b12; }
+.project-video-poster img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: .78; }
+.project-video-poster span { position: absolute; inset: auto 0 0; padding: 28px 14px 12px; color: #fff; background: linear-gradient(transparent, rgba(2,8,15,.92)); font-size: .75rem; font-weight: 700; }
+.project-video-card h3 { margin: 0; padding: 15px 17px 17px; font-size: 1rem; line-height: 1.4; }
 .portfolio-contact { max-width: 880px; padding-bottom: 60px; }
 .portfolio-contact h2 { margin: 10px 0; font-size: clamp(2rem, 4vw, 3.6rem); letter-spacing: -.06em; }
 .portfolio-contact > p:not(.section-label) { color: var(--muted); font-size: 1.03rem; }
 .portfolio-contact .hero-actions, .portfolio-hero .hero-actions { margin-top: 28px; }
 .portfolio-contact .btn, .portfolio-hero .btn { width: auto; }
 .site-footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
-@media (max-width: 900px) { .portfolio-skills, .agency-project-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .portfolio-skills, .agency-project-grid, .project-video-grid { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .portfolio-hero { padding: 20px 0 45px; } .portfolio-hero h1 { font-size: clamp(2.65rem, 12vw, 4.4rem); } .project-video-frame { aspect-ratio: 16 / 10; } .portfolio-contact .btn, .portfolio-hero .btn { width: 100%; } }
