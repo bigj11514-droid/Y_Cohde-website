@@ -1135,8 +1135,12 @@ body::after {
 .agency-project { overflow: hidden; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 16px; background: rgba(18,23,33,.72); transition: transform .2s ease, border-color .2s ease; }
 .agency-project:hover { transform: translateY(-4px); border-color: rgba(var(--accent-rgb), .55); }
 .agency-project[hidden] { display: none; }
-.agency-project > img { display: block; width: 100%; height: 260px; object-fit: cover; object-position: top center; border-bottom: 1px solid rgba(var(--accent-rgb), .18); }
-.agency-project > div { padding: 23px; }
+.project-video-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #070b12; border-bottom: 1px solid rgba(var(--accent-rgb), .28); }
+.project-video-frame > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: .76; }
+.project-video-prompt { position: absolute; inset: auto 0 0; display: flex; align-items: center; gap: 10px; padding: 32px 16px 14px; color: #fff; background: linear-gradient(transparent, rgba(2, 8, 15, .95)); }
+.project-video-prompt > span { display: grid; width: 34px; height: 34px; flex: 0 0 auto; place-items: center; padding-left: 2px; border: 1px solid rgba(var(--accent-rgb), .7); border-radius: 50%; color: var(--accent); background: rgba(2, 8, 15, .75); font-size: .75rem; }
+.project-video-prompt p { margin: 0; color: #fff; font-size: .76rem; font-weight: 700; }
+.agency-project > div:not(.project-video-frame) { padding: 23px; }
 .agency-project h3 { margin: 10px 0; font-size: 1.45rem; letter-spacing: -.04em; }
 .agency-project > div > p:not(.section-label) { margin: 0; color: var(--muted); line-height: 1.65; }
 .agency-project dl { display: grid; gap: 12px; margin: 20px 0; }
@@ -1151,4 +1155,4 @@ body::after {
 .portfolio-contact .btn, .portfolio-hero .btn { width: auto; }
 .site-footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
 @media (max-width: 900px) { .portfolio-skills, .agency-project-grid { grid-template-columns: 1fr; } }
-@media (max-width: 760px) { .portfolio-hero { padding: 20px 0 45px; } .portfolio-hero h1 { font-size: clamp(2.65rem, 12vw, 4.4rem); } .agency-project > img { height: 225px; } .portfolio-contact .btn, .portfolio-hero .btn { width: 100%; } }
+@media (max-width: 760px) { .portfolio-hero { padding: 20px 0 45px; } .portfolio-hero h1 { font-size: clamp(2.65rem, 12vw, 4.4rem); } .project-video-frame { aspect-ratio: 16 / 10; } .portfolio-contact .btn, .portfolio-hero .btn { width: 100%; } }
