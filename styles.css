@@ -1124,6 +1124,11 @@ body::after {
 .portfolio-hero > p:not(.eyebrow):not(.section-label) { max-width: 630px; color: var(--muted); font-size: 1.05rem; line-height: 1.7; }
 .portfolio-tech-line { margin-top: 18px !important; color: #d6f8ac !important; font-size: .8rem !important; font-weight: 800; }
 .portfolio-intro > p { max-width: 760px; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+.portfolio-trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.portfolio-trust-grid article { padding: 22px; border: 1px solid rgba(var(--accent-rgb), .23); border-radius: 14px; background: rgba(18,23,33,.7); }
+.portfolio-trust-grid article > span { color: var(--accent); font: 800 .66rem/1 ui-monospace, monospace; letter-spacing: .12em; }
+.portfolio-trust-grid h3 { margin: 15px 0 8px; font-size: 1rem; }
+.portfolio-trust-grid p { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.6; }
 .portfolio-skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
 .portfolio-skills article { padding: 25px; border: 1px solid rgba(var(--accent-rgb), .23); border-radius: 14px; background: rgba(18,23,33,.7); }
 .portfolio-skills h3 { margin: 0 0 10px; font-size: 1.1rem; }
@@ -1180,4 +1185,5 @@ a.project-social-link:hover, a.project-social-link:focus-visible { color: #07100
 .portfolio-contact .btn, .portfolio-hero .btn { width: auto; }
 .site-footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
 @media (max-width: 900px) { .portfolio-skills, .agency-project-grid, .project-video-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .portfolio-trust-grid { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .portfolio-hero { padding: 20px 0 45px; } .portfolio-hero h1 { font-size: clamp(2.65rem, 12vw, 4.4rem); } .project-video-frame { aspect-ratio: 16 / 10; } .portfolio-contact .btn, .portfolio-hero .btn { width: 100%; } }
