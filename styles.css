@@ -1140,6 +1140,8 @@ body::after {
 .project-video-prompt { position: absolute; inset: auto 0 0; display: flex; align-items: center; gap: 10px; padding: 32px 16px 14px; color: #fff; background: linear-gradient(transparent, rgba(2, 8, 15, .95)); }
 .project-video-prompt > span { display: grid; width: 34px; height: 34px; flex: 0 0 auto; place-items: center; padding-left: 2px; border: 1px solid rgba(var(--accent-rgb), .7); border-radius: 50%; color: var(--accent); background: rgba(2, 8, 15, .75); font-size: .75rem; }
 .project-video-prompt p { margin: 0; color: #fff; font-size: .76rem; font-weight: 700; }
+.project-video-prompt a { color: #fff; font-size: .76rem; font-weight: 700; text-decoration: none; }
+.project-video-prompt a:hover, .project-video-prompt a:focus-visible { color: var(--accent); text-decoration: underline; }
 .agency-project > div:not(.project-video-frame) { padding: 23px; }
 .agency-project-detail-image { display: block; width: 100%; max-height: 300px; margin: 16px 0; object-fit: cover; object-position: top center; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 10px; }
 .agency-project h3 { margin: 10px 0; font-size: 1.45rem; letter-spacing: -.04em; }
@@ -1153,7 +1155,8 @@ body::after {
 .project-video-card { overflow: hidden; border: 1px solid rgba(var(--accent-rgb), .22); border-radius: 14px; background: rgba(18,23,33,.72); }
 .project-video-poster { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #070b12; }
 .project-video-poster img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: .78; }
-.project-video-poster span { position: absolute; inset: auto 0 0; padding: 28px 14px 12px; color: #fff; background: linear-gradient(transparent, rgba(2,8,15,.92)); font-size: .75rem; font-weight: 700; }
+.project-video-link { position: absolute; inset: auto 0 0; display: block; padding: 28px 14px 12px; color: #fff; background: linear-gradient(transparent, rgba(2,8,15,.92)); font-size: .75rem; font-weight: 700; text-decoration: none; }
+.project-video-link:hover, .project-video-link:focus-visible { color: var(--accent); text-decoration: underline; }
 .project-video-card h3 { margin: 0; padding: 15px 17px 0; font-size: 1rem; line-height: 1.4; }
 .project-video-details { display: grid; gap: 12px; margin: 0; padding: 15px 17px 18px; }
 .project-video-details > div { padding-left: 11px; border-left: 2px solid rgba(var(--accent-rgb), .45); }
