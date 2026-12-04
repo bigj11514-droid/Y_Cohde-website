@@ -319,6 +319,7 @@ document.addEventListener('keydown', (event) => {
 
 const projectFilterButtons = document.querySelectorAll('.project-filters [data-filter]');
 const agencyProjects = document.querySelectorAll('.agency-project[data-category]');
+const projectNicheGroups = document.querySelectorAll('.project-niche-group');
 
 projectFilterButtons.forEach((button) => {
   button.addEventListener('click', () => {
@@ -326,6 +327,9 @@ projectFilterButtons.forEach((button) => {
     projectFilterButtons.forEach((item) => item.classList.toggle('is-active', item === button));
     agencyProjects.forEach((project) => {
       project.hidden = filter !== 'all' && !project.dataset.category.split(' ').includes(filter);
+    });
+    projectNicheGroups.forEach((group) => {
+      group.hidden = !group.querySelector('.agency-project[data-category]:not([hidden])');
     });
   });
 });

@@ -1137,7 +1137,13 @@ body::after {
 .project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 25px 0; }
 .project-filters button { min-height: 40px; padding: 8px 14px; color: #dce8d2; border: 1px solid rgba(var(--accent-rgb), .27); border-radius: 8px; background: transparent; font: 700 .76rem/1 inherit; cursor: pointer; }
 .project-filters button:hover, .project-filters button.is-active { color: #071008; border-color: var(--accent); background: var(--accent); }
-.agency-project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.agency-project-grid { display: block; }
+.project-niche-group + .project-niche-group { margin-top: 40px; }
+.project-niche-heading { margin-bottom: 16px; }
+.project-niche-heading .section-label { margin-bottom: 8px; }
+.project-niche-heading h3 { margin: 0 0 7px; font-size: 1.35rem; letter-spacing: -.035em; }
+.project-niche-heading > p:last-child { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.55; }
+.agency-project-group-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .agency-project { overflow: hidden; border: 1px solid rgba(var(--accent-rgb), .2); border-radius: 16px; background: rgba(18,23,33,.72); transition: transform .2s ease, border-color .2s ease; }
 .agency-project:hover { transform: translateY(-4px); border-color: rgba(var(--accent-rgb), .55); }
 .agency-project[hidden] { display: none; }
@@ -1184,6 +1190,6 @@ a.project-social-link:hover, a.project-social-link:focus-visible { color: #07100
 .portfolio-contact .hero-actions, .portfolio-hero .hero-actions { margin-top: 28px; }
 .portfolio-contact .btn, .portfolio-hero .btn { width: auto; }
 .site-footer a { color: var(--accent); font-weight: 700; text-decoration: none; }
-@media (max-width: 900px) { .portfolio-skills, .agency-project-grid, .project-video-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .portfolio-skills, .agency-project-group-grid, .project-video-grid { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .portfolio-trust-grid { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .portfolio-hero { padding: 20px 0 45px; } .portfolio-hero h1 { font-size: clamp(2.65rem, 12vw, 4.4rem); } .project-video-frame { aspect-ratio: 16 / 10; } .portfolio-contact .btn, .portfolio-hero .btn { width: 100%; } }
